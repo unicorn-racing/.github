@@ -43,10 +43,11 @@ We build and race 1:10-scale autonomous cars (RoboRacer). This organization host
 | | Repository | |
 |---|---|---|
 | 🏎️ | **racestack** | the racing stack in Rust: localization, planning, overtaking, control, a fail-closed drive gate |
-| 📡 | **pitwall** | UR Pitwall, the race-engineering viewer: live telemetry and replay |
+| 📡 | **[pitwall](https://github.com/unicorn-racing/pitwall)** | UR Pitwall, the race-engineering viewer: live telemetry and replay |
 | 🗺️ | **lidar2d-slam** | 2D lidar SLAM and localization (Cartographer 2D, ported to Rust) |
 | 🎮 | **sim** · **sim-assets** | the car in Isaac Sim with real sensors, and the lab hall as a digital twin |
 | 📈 | **sim2real** | fitting the simulator to the real car |
-| 📚 | **docs** | start here: QUICKSTART and the list of repositories |
+| 📚 | **[docs](https://github.com/unicorn-racing/docs)** | start here: QUICKSTART and the list of repositories |
+| 🤖 | **[roboracer-agent-kit](https://github.com/unicorn-racing/roboracer-agent-kit)** | agent-readable setup skills, tested configs and measured benchmarks for RoboRacer cars (EN/KO) |
 
-<sub>Most repositories are shared within the lab for now.</sub>
+<sub>The remaining repositories are shared within the lab for now.</sub>
