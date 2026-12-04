@@ -43,7 +43,7 @@ We build and race 1:10-scale autonomous cars (RoboRacer). This organization host
 | | Repository | |
 |---|---|---|
 | 🏎️ | **[ur-racestack](https://github.com/unicorn-racing/ur-racestack)** | the racing stack in Rust: localization, planning, overtaking, control, a fail-closed drive gate |
-| 🏔️ | **[ur-racestack-3d](https://github.com/unicorn-racing/ur-racestack-3d)** · **[ur-globalplan-3d](https://github.com/unicorn-racing/ur-globalplan-3d)** | the ICRA 2026 3D stack (1st place, ROS 1): 3D raceline on slopes and bridges, slope-aware speed, SQP overtaking |
+| 🏔️ | **[ur-racestack-3d](https://github.com/unicorn-racing/ur-racestack-3d)** · **[ur-globalplan-3d](https://github.com/unicorn-racing/ur-globalplan-3d)** · **[TDF-Loc](https://github.com/unicorn-racing/TDF-Loc)** · **[RA-Track](https://github.com/unicorn-racing/RA-Track)** | the ICRA 2026 3D stack (1st place, ROS 1): 3D raceline on slopes and bridges, slope-aware speed, SQP overtaking, LiDAR-inertial localization on a 3D map, raceline-aware opponent tracking |
 | 📡 | **[ur-pit](https://github.com/unicorn-racing/ur-pit)** | UR-Pit, the race-engineering viewer, control board and telemetry suite |
 | 🗺️ | **[lidar2d-slam](https://github.com/unicorn-racing/lidar2d-slam)** | 2D lidar SLAM and localization (Cartographer 2D, ported to Rust) |
 | 🎮 | **[sim-isaac](https://github.com/unicorn-racing/sim-isaac)** · **[sim-lite](https://github.com/unicorn-racing/sim-lite)** · **[sim-assets](https://github.com/unicorn-racing/sim-assets)** | the car in Isaac Sim with real sensors, a light CPU version without NVIDIA (in development), and the lab hall as a digital twin |
