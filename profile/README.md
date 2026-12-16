@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://hmcl-unist.github.io/unicorn-racing/"><b>Blog</b></a>
+  <a href="https://unicorn-racing.github.io/"><b>Blog</b></a>
   &nbsp;·&nbsp;
   <a href="https://hmcl-unist.github.io/"><b>HMCLab</b></a>
 </p>
